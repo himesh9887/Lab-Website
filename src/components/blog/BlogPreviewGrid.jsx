@@ -1,4 +1,5 @@
-import Calendar from 'lucide-react/dist/esm/icons/calendar.js';
+import { Link } from 'react-router-dom';
+import { Calendar } from 'lucide-react';
 import Card from '@/components/common/Card.jsx';
 import SectionHeader from '@/components/common/SectionHeader.jsx';
 import { useApp } from '@/context/useApp.js';
@@ -21,8 +22,9 @@ export default function BlogPreviewGrid() {
                 <Calendar size={15} aria-hidden="true" />
                 {formatDate(post.date)} · {post.readTime}
               </div>
-              <h3 className="mt-4 text-xl font-extrabold leading-tight">{post.title}</h3>
+              <h3 className="mt-4 text-xl font-extrabold leading-tight"><Link to={`/blog/${post.slug}`} className="hover:text-teal-800">{post.title}</Link></h3>
               <p className="mt-3 text-sm leading-6 text-muted">{post.excerpt}</p>
+              <Link to={`/blog/${post.slug}`} className="mt-5 inline-flex text-sm font-extrabold text-teal-800 hover:text-teal-950">Read guide</Link>
             </Card>
           ))}
         </div>

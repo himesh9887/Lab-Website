@@ -17,7 +17,10 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: #ffffff;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(209, 250, 239, 0.72), transparent 34rem),
+    linear-gradient(180deg, #fbfefd 0%, #ffffff 48%, #f4faf8 100%);
 }
 
 img {
@@ -45,11 +48,11 @@ img {
 
 @layer components {
   .section {
-    @apply py-16 md:py-24;
+    @apply relative overflow-hidden py-16 md:py-24 xl:py-28;
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.14em] text-teal-700;
+    @apply inline-flex items-center gap-2 rounded-agency border border-teal-100 bg-white/75 px-3 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-teal-800 shadow-sm backdrop-blur;
   }
 
   .focus-ring {
@@ -57,6 +60,18 @@ img {
   }
 
   .glass-panel {
-    @apply border border-white/55 bg-white/90 shadow-soft backdrop-blur;
+    @apply border border-white/60 bg-white/90 shadow-soft backdrop-blur-xl;
+  }
+
+  .premium-card {
+    @apply rounded-agency border border-teal-100/80 bg-white/95 shadow-card backdrop-blur transition-colors duration-300;
+  }
+
+  .field-control {
+    @apply focus-ring w-full rounded-agency border border-teal-100 bg-white px-4 py-3 text-sm font-semibold text-ink shadow-sm transition duration-200 placeholder:text-muted/70 hover:border-teal-200 focus:border-teal-600;
+  }
+
+  .section-surface {
+    @apply bg-[linear-gradient(135deg,rgba(236,253,248,0.92),rgba(255,255,255,0.98)_45%,rgba(232,245,255,0.76))];
   }
 }

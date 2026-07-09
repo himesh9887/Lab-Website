@@ -1,8 +1,11 @@
+import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import StateBlock from '@/components/common/StateBlock.jsx';
 import { useApp } from '@/context/useApp.js';
 import { formatINR } from '@/utils/formatters.js';
+
+const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export default function TestTable() {
   const { labData } = useApp();
@@ -54,7 +57,7 @@ export default function TestTable() {
                 <tbody className="divide-y divide-teal-100 bg-white">
                   {tests.map((test) => (
                     <tr key={test.name} className="hover:bg-mist">
-                      <td className="px-5 py-4 font-bold text-ink">{test.name}</td>
+                      <td className="px-5 py-4 font-bold text-ink"><Link className="text-teal-900 hover:text-teal-700" to={`/tests/${slugify(test.name)}`}>{test.name}</Link></td>
                       <td className="px-5 py-4 text-muted">{test.category}</td>
                       <td className="px-5 py-4 text-muted">{test.sample}</td>
                       <td className="px-5 py-4 text-muted">{test.tat}</td>

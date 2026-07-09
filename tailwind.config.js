@@ -13,27 +13,32 @@ export default {
     },
     extend: {
       colors: {
-        ink: '#10201f',
-        muted: '#5f6f6d',
-        mist: '#f3f8f6',
+        ink: '#0b1f1d',
+        muted: '#526462',
+        mist: '#f4faf8',
+        pearl: '#fbfefd',
         teal: {
           50: '#ecfdf8',
           100: '#d1faef',
+          200: '#9ee8dc',
           600: '#0f766e',
           700: '#0b5f59',
-          900: '#073b37'
+          800: '#084d49',
+          900: '#062f2c'
         },
         coral: '#f9735b',
         saffron: '#f5a524',
-        clinic: '#e8f5ff'
+        clinic: '#e8f5ff',
+        navy: '#14213d'
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         display: ['Manrope', 'Inter', 'ui-sans-serif', 'system-ui']
       },
       boxShadow: {
-        soft: '0 18px 60px rgba(13, 80, 73, 0.13)',
-        card: '0 12px 36px rgba(17, 31, 29, 0.09)'
+        soft: '0 24px 80px rgba(10, 72, 67, 0.16)',
+        card: '0 16px 48px rgba(17, 31, 29, 0.10)',
+        glow: '0 0 45px rgba(15, 118, 110, 0.22)'
       },
       borderRadius: {
         agency: '8px'

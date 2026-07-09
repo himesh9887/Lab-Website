@@ -1,13 +1,16 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { cn } from '@/helpers/classNames.js';
 
 const variants = {
-  primary: 'bg-teal-700 text-white hover:bg-teal-900 shadow-card',
-  secondary: 'bg-white text-teal-900 border border-teal-100 hover:bg-teal-50',
-  coral: 'bg-coral text-white hover:bg-[#e55f48] shadow-card',
+  primary: 'bg-gradient-to-r from-teal-700 to-teal-800 text-white hover:from-teal-800 hover:to-teal-900 shadow-card',
+  secondary: 'bg-white text-teal-900 border border-teal-100 hover:border-teal-200 hover:bg-teal-50',
+  coral: 'bg-gradient-to-r from-coral to-[#f05f45] text-white hover:from-[#ef654d] hover:to-[#df5238] shadow-card',
   ghost: 'text-teal-900 hover:bg-teal-50'
 };
+
+const MotionLink = motion(Link);
 
 export default function Button({
   children,
@@ -33,15 +36,15 @@ export default function Button({
 
   if (to) {
     return (
-      <Link to={to} className={styles} {...props}>
+      <MotionLink to={to} className={styles} whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} {...props}>
         {content}
-      </Link>
+      </MotionLink>
     );
   }
 
   return (
-    <button type={type} className={styles} {...props}>
+    <motion.button type={type} className={styles} whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }} {...props}>
       {content}
-    </button>
+    </motion.button>
   );
 }

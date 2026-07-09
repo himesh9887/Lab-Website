@@ -1,4 +1,5 @@
 import { Award, Clock, FlaskConical, MapPin } from 'lucide-react';
+import { motion } from 'framer-motion';
 import Button from '@/components/common/Button.jsx';
 import { navItems } from '@/constants/navigation.js';
 import { useApp } from '@/context/useApp.js';
@@ -12,10 +13,11 @@ export default function HeroSection() {
     <section className="relative overflow-hidden bg-mist">
       <div className="absolute inset-0">
         <img src={heroImage} alt="Modern diagnostic laboratory with pathology equipment" className="h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/88 to-white/35" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(251,254,253,0.98)_0%,rgba(251,254,253,0.92)_42%,rgba(251,254,253,0.42)_100%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-white to-transparent" />
       </div>
-      <div className="container relative grid min-h-[calc(100vh-80px)] items-center gap-10 py-16 lg:grid-cols-[1.05fr_0.95fr]">
-        <div className="max-w-3xl" {...fadeInUp()}>
+      <div className="container relative grid min-h-[calc(100vh-80px)] items-center gap-10 py-16 lg:grid-cols-[1.04fr_0.96fr]">
+        <motion.div className="max-w-3xl" {...fadeInUp()}>
           <p className="eyebrow">
             <FlaskConical size={17} /> NABL-ready diagnostics in Pune
           </p>
@@ -37,16 +39,16 @@ export default function HeroSection() {
               [Award, 'Quality-reviewed'],
               [MapPin, 'Pune-wide collection']
             ].map(([Icon, text]) => (
-              <div key={text} className="glass-panel rounded-agency px-4 py-3 text-sm font-bold text-teal-900">
+              <motion.div key={text} className="glass-panel rounded-agency px-4 py-3 text-sm font-bold text-teal-900" whileHover={{ y: -4 }}>
                 <Icon className="mb-2" size={19} aria-hidden="true" />
                 {text}
-              </div>
+              </motion.div>
             ))}
           </div>
-        </div>
-        <div className="hidden lg:block" {...fadeInUp(1)}>
-          <div className="glass-panel ml-auto max-w-md rounded-agency p-5">
-            <p className="text-sm font-bold uppercase tracking-[0.14em] text-teal-700">Today’s operations</p>
+        </motion.div>
+        <motion.div className="hidden lg:block" {...fadeInUp(1)}>
+          <motion.div className="glass-panel ml-auto max-w-md rounded-agency p-5" animate={{ y: [0, -10, 0] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}>
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-teal-800">Today’s operations</p>
             <div className="mt-4 grid gap-3">
               {labData.stats.map((stat) => (
                 <div key={stat.label} className="flex items-center justify-between rounded-agency bg-white p-4">
@@ -55,8 +57,8 @@ export default function HeroSection() {
                 </div>
               ))}
             </div>
-          </div>
-        </div>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   );

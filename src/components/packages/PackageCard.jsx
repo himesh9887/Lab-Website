@@ -6,7 +6,9 @@ import { formatINR } from '@/utils/formatters.js';
 
 export default function PackageCard({ plan, featured = false }) {
   return (
-    <Card className={featured ? 'border-teal-700 bg-teal-900 text-white' : ''}>
+    <Card className={featured ? 'relative overflow-hidden border-teal-700 bg-teal-900 text-white shadow-glow' : 'h-full'}>
+      {featured ? <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,165,36,0.18),transparent_42%)]" /> : null}
+      <div className="relative">
       <p className={`text-sm font-bold uppercase tracking-[0.14em] ${featured ? 'text-teal-100' : 'text-teal-700'}`}>
         {plan.tests} parameters
       </p>
@@ -24,6 +26,7 @@ export default function PackageCard({ plan, featured = false }) {
       <Button to={navItems.appointment.path} variant={featured ? 'secondary' : 'primary'} className="mt-7 w-full">
         Book Package
       </Button>
+      </div>
     </Card>
   );
 }

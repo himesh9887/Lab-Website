@@ -1,25 +1,18 @@
-import { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { siteConfig } from '@/constants/site.js';
 
 export default function Seo({ title, description }) {
-  useEffect(() => {
-    const pageTitle = title ? `${title} | ${siteConfig.name}` : siteConfig.defaultSeo.title;
-    const pageDescription = description || siteConfig.defaultSeo.description;
-    document.title = pageTitle;
-    setMeta('description', pageDescription);
-    setMeta('og:title', pageTitle, 'property');
-    setMeta('og:description', pageDescription, 'property');
-  }, [description, title]);
+  const pageTitle = title ? `${title} | ${siteConfig.name}` : siteConfig.defaultSeo.title;
+  const pageDescription = description || siteConfig.defaultSeo.description;
 
-  return null;
-}
-
-function setMeta(name, content, attribute = 'name') {
-  let tag = document.querySelector(`meta[${attribute}="${name}"]`);
-  if (!tag) {
-    tag = document.createElement('meta');
-    tag.setAttribute(attribute, name);
-    document.head.appendChild(tag);
-  }
-  tag.setAttribute('content', content);
+  return (
+    <Helmet>
+      <title>{pageTitle}</title>
+      <meta name="description" content={pageDescription} />
+      <meta property="og:title" content={pageTitle} />
+      <meta property="og:description" content={pageDescription} />
+      <meta property="og:type" content="website" />
+      <meta name="twitter:card" content="summary_large_image" />
+    </Helmet>
+  );
 }
