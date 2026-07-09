@@ -1,0 +1,175 @@
+{
+  "stats": [
+    { "label": "Tests processed yearly", "value": "12.5L+" },
+    { "label": "Average report TAT", "value": "8 hrs" },
+    { "label": "Home collections monthly", "value": "18k+" },
+    { "label": "Partner doctors", "value": "420+" }
+  ],
+  "services": [
+    {
+      "id": "pathology",
+      "title": "Clinical Pathology",
+      "summary": "Routine and advanced blood, urine, stool, and body fluid investigations with strict internal quality checks.",
+      "details": "Our pathology desk handles high-volume daily diagnostics with barcode tracking, automated analysers, and clinical review before release.",
+      "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "home-collection",
+      "title": "Home Sample Collection",
+      "summary": "Trained phlebotomists visit homes across Pune with temperature-controlled sample handling.",
+      "details": "Patients receive slot reminders, collector identity details, digital payment options, and same-day status updates.",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "preventive-health",
+      "title": "Preventive Health Packages",
+      "summary": "Curated profiles for diabetes, thyroid, cardiac risk, senior care, women’s wellness, and executive screening.",
+      "details": "Packages are designed by pathologists for Indian lifestyle risks and include doctor-friendly summary reports.",
+      "image": "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate Wellness Camps",
+      "summary": "On-site screening camps, digital dashboards, and occupational health reporting for growing teams.",
+      "details": "Our operations team manages registration, sample logistics, branded reports, and employee counselling support.",
+      "image": "https://images.unsplash.com/photo-1581093458791-9f3c3ae81f80?auto=format&fit=crop&w=1200&q=85"
+    }
+  ],
+  "tests": [
+    { "name": "Complete Blood Count", "category": "Haematology", "sample": "Blood", "tat": "4 hours", "price": 350 },
+    { "name": "Thyroid Profile Total", "category": "Hormones", "sample": "Blood", "tat": "6 hours", "price": 650 },
+    { "name": "HbA1c", "category": "Diabetes", "sample": "Blood", "tat": "5 hours", "price": 520 },
+    { "name": "Liver Function Test", "category": "Biochemistry", "sample": "Blood", "tat": "8 hours", "price": 850 },
+    { "name": "Kidney Function Test", "category": "Biochemistry", "sample": "Blood", "tat": "8 hours", "price": 800 },
+    { "name": "Vitamin D 25 Hydroxy", "category": "Vitamins", "sample": "Blood", "tat": "24 hours", "price": 1200 },
+    { "name": "Lipid Profile", "category": "Cardiac Risk", "sample": "Blood", "tat": "8 hours", "price": 750 },
+    { "name": "Urine Routine Microscopy", "category": "Clinical Pathology", "sample": "Urine", "tat": "4 hours", "price": 250 }
+  ],
+  "packages": [
+    {
+      "name": "Swasthya Basic",
+      "price": 999,
+      "idealFor": "Young adults and routine annual screening",
+      "tests": 42,
+      "features": ["CBC", "Diabetes screen", "Liver profile", "Kidney profile", "Lipid profile"]
+    },
+    {
+      "name": "Family Care Plus",
+      "price": 2499,
+      "idealFor": "Parents and working professionals",
+      "tests": 78,
+      "features": ["Thyroid profile", "Vitamin B12", "Vitamin D", "Cardiac markers", "Doctor summary"]
+    },
+    {
+      "name": "Senior Wellness",
+      "price": 3499,
+      "idealFor": "Patients above 55 years",
+      "tests": 92,
+      "features": ["Arthritis markers", "Renal risk", "Cardiac risk", "Electrolytes", "Priority home visit"]
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Meera Kulkarni",
+      "role": "Consultant Pathologist",
+      "experience": "16 years",
+      "image": "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&fit=crop&w=900&q=85",
+      "focus": "Haematology, quality assurance, and critical value reporting"
+    },
+    {
+      "name": "Dr. Arjun Deshmukh",
+      "role": "Clinical Biochemist",
+      "experience": "12 years",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=85",
+      "focus": "Diabetes, renal panels, and preventive health interpretation"
+    },
+    {
+      "name": "Ms. Kavya Nair",
+      "role": "Lab Operations Lead",
+      "experience": "10 years",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85",
+      "focus": "Sample logistics, home collection training, and patient experience"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Priya Sharma",
+      "location": "Aundh",
+      "quote": "The home collection was punctual, hygienic, and the report arrived before my diabetologist appointment."
+    },
+    {
+      "name": "Rahul Iyer",
+      "location": "Hinjewadi",
+      "quote": "Their corporate camp for our office was smooth. Employees could book slots and download reports without follow-ups."
+    },
+    {
+      "name": "Nandita Patil",
+      "location": "Baner",
+      "quote": "The receptionist explained the fasting requirement clearly and the lab felt very modern and calm."
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Automated Biochemistry Bay",
+      "category": "Laboratory",
+      "image": "https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "title": "Patient Reception Lounge",
+      "category": "Experience",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "title": "Sample Processing Desk",
+      "category": "Quality",
+      "image": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "title": "Home Collection Team",
+      "category": "Care",
+      "image": "https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1200&q=85"
+    }
+  ],
+  "blogs": [
+    {
+      "slug": "fasting-blood-test-guide",
+      "title": "How to prepare for fasting blood tests in Indian summers",
+      "excerpt": "Simple guidance on hydration, medicines, tea, coffee, and ideal morning collection slots.",
+      "date": "2026-06-18",
+      "readTime": "4 min read"
+    },
+    {
+      "slug": "hba1c-vs-fasting-sugar",
+      "title": "HbA1c vs fasting sugar: what should families track?",
+      "excerpt": "A practical explanation for diabetes monitoring and why both values tell different stories.",
+      "date": "2026-05-29",
+      "readTime": "5 min read"
+    },
+    {
+      "slug": "monsoon-health-panel",
+      "title": "Monsoon fever panels: when dengue, malaria, and typhoid testing matters",
+      "excerpt": "Know when to test, what symptoms to watch, and how early diagnosis helps recovery.",
+      "date": "2026-05-10",
+      "readTime": "6 min read"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you provide home sample collection?",
+      "answer": "Yes. Home collection is available across Pune from 6:30 AM to 8:30 PM with trained phlebotomists and temperature-controlled transport."
+    },
+    {
+      "question": "How will I receive my reports?",
+      "answer": "Reports are delivered by SMS and email through a secure digital link. Printed reports can be collected from the branch."
+    },
+    {
+      "question": "Are fasting tests available early morning?",
+      "answer": "Yes. Priority morning slots are available for fasting profiles, diabetes panels, lipid profiles, and health packages."
+    }
+  ],
+  "branches": [
+    { "name": "Baner Main Lab", "hours": "6:30 AM - 9:00 PM", "phone": "+91 98765 43210" },
+    { "name": "Kothrud Collection Centre", "hours": "7:00 AM - 8:00 PM", "phone": "+91 98765 43211" },
+    { "name": "Hinjewadi Corporate Desk", "hours": "7:30 AM - 7:30 PM", "phone": "+91 98765 43212" }
+  ]
+}
